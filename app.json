@@ -1,0 +1,30 @@
+{
+    "expo": {
+      "name": "Gemeente Amsterdam",
+      "slug": "gemeente-amsterdam",
+      "version": "1.0.0",
+      "scheme": "gemeente-amsterdam",
+      "orientation": "portrait",
+      "icon": "./assets/images/amsterdam-logo.png",
+      "userInterfaceStyle": "light",
+      "splash": {
+        "image": "./assets/images/splash.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#ffffff"
+      },
+      "assetBundlePatterns": [
+        "**/*"
+      ],
+      "ios": {
+        "supportsTablet": true,
+        "bundleIdentifier": "com.gemeente.amsterdam"
+      },
+      "android": {
+        "adaptiveIcon": {
+          "foregroundImage": "./assets/images/adaptive-icon.png",
+          "backgroundColor": "#ffffff"
+        },
+        "package": "com.gemeente.amsterdam"
+      }
+    }
+  }
