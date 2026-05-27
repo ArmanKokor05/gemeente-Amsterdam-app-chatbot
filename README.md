@@ -1,21 +1,13 @@
-# 2025-2026 Semester 2 PublicLab
+# 2025-2026 Gemeente Amsterdam app chatbot
 
-## Hoe is deze repository ingericht
+Dit is mijn meest recente groepsproject, ontwikkeld tijdens mijn opleiding aan de HvA. De chatbot is gebouwd met React TSX, Expo Go en Mistral AI en is ontworpen voor de Gemeente Amsterdam als hulpmiddel voor laaggeletterden die informatie zoeken over gemeentelijke diensten.
 
-Story-board: Bij Plan > Issues boards vind je per sprint een sprintboard. Hierop kan userstories en taken voor jouw project
-Repository: Met het plusje kan je een nieuwe Directory aanmaken. Alle projectdocumentatie dient hier te worden opgeslagen.
+(Dit project is nog niet afgerond)
 
-
-## Installatie
-
-In deze omgeving is nog niets ingestalleerd. Doe dit in overleg met jouw docent. Wat er in ieder geval moet gebeuren:
-VS-code installeren<br>
-Git installeren<br>
-SSH-key toevoegen op Gitlab<br>
-Project clonen vanaf Gitlab<br>
-
-## Studiehandleiding
-
-In de Studiehandleiding op de DLO staat beschreven welke competenties je gaat ontwikkelen en wat de leeruitkomsten zijn voor dit blok.<br>
-<br>
-Veel succes in Public Lab!
+## Werkende functies binnen de chatbot
+- inputveld om vragen te stellen
+- Error + bevesting meldingen
+- Optie om chat te resetten
+- Voorbeeld vragen om makkelijk het gesprek te starten
+- Uitleg modal die de huidige pagina uitlegt
+- De chatbot zelf die vragen beantwoord
